@@ -1,3 +1,4 @@
+export { resolveGlobalOptions, type GlobalCliOptions } from "./options.js";
 import type { BuildResult } from "@stupefy/shared";
 
 /** Control how much detail appears in a CLI build summary. */
